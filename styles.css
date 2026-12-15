@@ -1,0 +1,352 @@
+:root {
+  /* Light mode */  
+  --color-white-surface: #ffffff;
+  --color-black-text: #1a1a1a;
+
+  /* Header and titles */
+  --color-headers-titles: black;
+
+  /* Posts */
+  /* --color-post-title: rgb(161, 47, 213); */
+  --color-post-date: #494747;
+
+  /* Dark mode */
+  --color-dark-surface: rgb(33, 33, 33);
+  --color-white-text: #ffffff;
+
+  --color-vu: #0077B3;
+  --color-buzz: rgb(161, 47, 213);
+
+
+/* Apple colors */
+  --color-apple-green: #61BB46;
+  --color-apple-yellow: #FDB827;
+  --color-apple-orange: #F5821F;
+  --color-apple-red: #E03A3E;
+  --color-apple-purple: #963D97;
+  --color-apple-blue: #009DDC;
+}
+
+body {
+  color-scheme: light dark;
+  background: light-dark(var(--color-white-surface), var(--color-dark-surface));
+  color: light-dark(var(--color-black-text), var(--color-white-text));
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+  margin : 0 
+}
+
+.container {
+    width: 700px;
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100vh - 50px); /* matches body padding-top: 50px */
+}
+
+/* Header layout */
+.terminal-header {
+    display: flex;  
+    align-items: center;
+    padding-left: 0px;
+    height: 30px;
+    position: relative;
+}
+
+.terminal-header .buzz {
+    margin-right: 8px;
+    display: flex;
+    align-items: center;
+    
+}
+.terminal-header .buzz img {
+    width: 120px;
+    height: 120px;
+}
+
+
+.buzz img {
+  width: 80px;
+  height: 80px;
+}
+
+.dev-title {
+    color: var(--color-headers-titles);
+    margin: 0;
+    font-size: 2em;
+    font-weight: 700;
+}
+
+.icons {
+    display: flex;
+    gap: 15px;
+    margin-left: auto;
+}
+.icon-img {
+    height: 24px;
+    width: auto;
+}
+
+
+.post-container{
+    display: flex;
+    margin-top: 90px;
+    flex-direction: column;
+}
+
+.post-container:not(:has(.post-item)) {
+  display: none;
+}
+
+.post-item {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    color: var(--color-headers-titles); 
+}
+
+.post-title {
+    font-size: 25px;
+    order: 1;
+    color: var(--color-headers-titles);
+    font-weight: 600;
+    text-decoration: none;
+    margin-bottom: 6px;
+}
+
+
+.post-date {
+    order: 2;
+    color: var(--color-post-date);
+    font-size: 0.9em;
+}
+
+
+.tech-header {
+  color: var(--color-headers-titles);
+  font-weight: 700;
+  font-size: 1.5rem;
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+
+.bioinformatics-header {
+  display: inline-flex;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+
+.bioinformatics-header span {
+  color: var(--color-black-text);
+  padding: 4px 5px;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.20);
+}
+
+.bioinformatics-header span:nth-child(1)  { background-color: var(--color-vu ); color: var(--color-white-text); }        
+.bioinformatics-header span:nth-child(2)  { background-color: #006b00; color: var(--color-white-text) }  
+    
+.bioinformatics-header span:nth-child(7)  { background-color: var(--color-vu); color: var(--color-white-text) }          
+.bioinformatics-header span:nth-child(8)  { background-color: var(--color-buzz);color: var(--color-white-text) }            
+.bioinformatics-header span:nth-child(9)  { background-color: #006b00; color: var(--color-white-text) }          
+.bioinformatics-header span:nth-child(10) { background-color: var(--color-buzz); color: var(--color-white-text) }              
+.bioinformatics-header span:nth-child(11) { background-color: var(--color-vu); color: var(--color-white-text) }                  
+.bioinformatics-header span:nth-child(14)  { background-color: #006b00; color: var(--color-white-text) }    
+ 
+
+
+/*
+.bioinformatics-header span:nth-child(1)  { background-color: #e61c1c; }          -- B
+.bioinformatics-header span:nth-child(2)  { background-color: #006b00; }          -- I
+.bioinformatics-header span:nth-child(3)  { background-color: #ff9900; }          -- O
+.bioinformatics-header span:nth-child(4)  { background-color: #ffe600; }          -- I
+.bioinformatics-header span:nth-child(5)  { background-color: #0066cc; }          -- N
+.bioinformatics-header span:nth-child(6)  { background-color: #800080; }          -- F
+.bioinformatics-header span:nth-child(7)  { background-color: var(--color-vu); }  -- O
+.bioinformatics-header span:nth-child(8)  { background-color: var(--color-buzz); }-- R
+.bioinformatics-header span:nth-child(9)  { background-color: #006b00; }          -- M
+.bioinformatics-header span:nth-child(10) { background-color: #3f51b5; }          -- A
+.bioinformatics-header span:nth-child(11) { background-color: var(--color-vu); }  -- T  
+.bioinformatics-header span:nth-child(12) { background-color: #ff9900; }          -- I
+.bioinformatics-header span:nth-child(13) { background-color: var(--color-vu); }  -- C
+.bioinformatics-header span:nth-child(14) { background-color: var(--color-buzz); }-- S
+*/
+
+
+/*
+.bioinformatics-header span:nth-child(1)  { background-color: var(--color-apple-green); }  -- B 
+.bioinformatics-header span:nth-child(2)  { background-color: var(--color-apple-yellow); } -- I
+.bioinformatics-header span:nth-child(3)  { background-color: var(--color-apple-orange); } -- O
+.bioinformatics-header span:nth-child(4)  { background-color: var(--color-apple-red); }    -- I 
+.bioinformatics-header span:nth-child(5)  { background-color: var(--color-apple-purple); } -- N
+.bioinformatics-header span:nth-child(6)  { background-color: var(--color-apple-blue); }   -- F
+.bioinformatics-header span:nth-child(7)  { background-color: var(--color-apple-green); }  -- O
+.bioinformatics-header span:nth-child(8)  { background-color: var(--color-apple-yellow); } -- R
+.bioinformatics-header span:nth-child(9)  { background-color: var(--color-apple-orange); } -- M
+.bioinformatics-header span:nth-child(10) { background-color: var(--color-apple-red); }    -- A
+.bioinformatics-header span:nth-child(11) { background-color: var(--color-apple-purple); } -- T
+.bioinformatics-header span:nth-child(12) { background-color: var(--color-apple-blue); }   -- I
+.bioinformatics-header span:nth-child(13) { background-color: var(--color-apple-green); }  -- C
+.bioinformatics-header span:nth-child(14) { background-color: var(--color-apple-yellow); } -- S
+*/
+
+
+
+
+/* POST styling */
+.mijn-blog-layout{
+  width: 700px;
+}
+
+.mijn-blog-layout .bioinformatics-header{
+  margin-top: 50px;
+  margin-bottom: 0;
+  display: inline-flex;
+}
+
+.postheader {
+  margin-top: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center; 
+}
+
+.postheader .bioinformatics-header {
+  margin: 0;
+}
+
+.postheader .buzz {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.postheader .buzz a,
+.postheader .buzz img {
+  display: block;
+}
+
+.postheader .post-date {
+  margin: 0;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+
+
+.blog-title{
+  margin-top: 30px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.mijn-blog-layout h1{
+  font-size: 20px;
+}
+
+.mijn-blog-layout h2{
+  font-size: 15px;
+  border: none !important;
+  margin-bottom: 0px;
+}
+
+.mijn-blog-layout h3{
+  font-size: 13px;
+}  
+
+.blog-intro-banner{
+  display: flex;
+}
+
+.vim-image {
+  display: block;
+  margin: 0 auto;
+  width: 150px; 
+}
+
+/* Filename bar (stays --color-vu in both light and dark mode) */
+.code-with-filename .code-with-filename-file,
+.code-with-filename .code-with-filename-file pre {
+  background-color: var(--color-vu) !important;
+  color: var(--color-white-text) !important;
+  border: none;
+}
+
+div.sourceCode,
+  .code-copy-outer-scaffold pre,
+  pre:not(.sourceCode) {
+    background-color: #f1f1f1 !important;
+  }
+
+
+
+::selection {
+  color:white;
+  background-color:var(--color-vu);
+}
+
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: var(--color-dark-surface);
+  }
+  ::selection {
+    color: var(--color-black-text);
+  }
+    
+  .icon-github {
+    filter: invert(1);
+  }
+  .dev-title,
+  .tech-header,
+  .post-title,
+  .post-date,  
+  .bioinformatics-header span{
+    color: #ffffff;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.20);
+  }
+  /* Dark mode code block background */
+  div.sourceCode,
+  .code-copy-outer-scaffold pre,
+  pre:not(.sourceCode) {
+    background-color: #3a3434 !important;
+  }
+  div.sourceCode code,
+  pre code {
+    color: var(--color-white-text) !important;
+  }
+}
+
+
+
+.listing-no-matching,
+.d-none {
+  display: none !important;
+}
+
+.mijn-blog-layout {
+  width: 700px;
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 10px);
+}
+
+.site-footer{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+  padding: 3rem 0 1rem;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+.site-footer a {
+  color: inherit;
+}
+
+

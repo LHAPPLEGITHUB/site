@@ -1,0 +1,70 @@
+---
+title: ""
+listing:
+  - id: tech-posts
+    contents: posts
+    sort: "date desc"
+    template: _post-list.ejs.md
+    include:
+      categories: [tech]
+  - id: bio-posts
+    contents: posts
+    sort: "date desc"
+    template: _post-list.ejs.md
+    include:
+      categories: [bioinformatics]
+format:
+  html:
+    theme: none
+    css: styles.css
+    toc: false
+    page-layout: full
+    include-in-header:
+      text: |
+        <meta name="theme-color" content="light dark">
+        <link rel="icon" type="image/png" href="Buzz.png">
+        <link rel="preconnect" href="https://rsms.me/">
+        <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+---
+
+```{=html}
+<main class="container">
+    <header class="terminal-header">
+        <div class="buzz"><img src="/Buzz.png"></div><div class="dev-title" id="show-bar"> LHAPPLE </div>
+        <div class="icons">
+            <a href="https://github.com/lhapplegithub" class="header-item">
+                <img src="github.svg" alt="GitHub logo" class="icon-img icon-github">
+            </a>
+            <a href="https://bsky.app/profile/lhapple82.bsky.social" class="header-item">
+                <img src="Bluesky.png" alt="Bluesky logo" class="icon-img">
+            </a>
+        </div>
+    </header>
+
+    <div class="post-container">
+        <div class="tech-header">Tech</div>
+```
+
+::: {#tech-posts}
+:::
+
+```{=html}
+    </div>
+
+    <div class="post-container">
+        <div class="bioinformatics-header">
+            <span>B</span><span>I</span><span>O</span><span>I</span><span>N</span><span>F</span><span>O</span><span>R</span><span>M</span><span>A</span><span>T</span><span>I</span><span>C</span><span>S</span>
+        </div>
+```
+
+::: {#bio-posts}
+:::
+
+```{=html}
+    </div> 
+
+    <footer class="site-footer">
+        <span>© 2026 LHAPPLE</span>
+    </footer>
+</main>
+```

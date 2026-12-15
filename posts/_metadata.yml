@@ -1,0 +1,8 @@
+format:
+  html:
+    css: ../styles.css
+    template: ../custom-template.html
+    code-fold: true
+    highlight-style: none
+    
+    
