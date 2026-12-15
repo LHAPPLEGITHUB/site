@@ -73,9 +73,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-project','listing-engines','listing-language','listing-format','listing-website','listing-title','listing-date','listing-date-modified','listing-categories','listing-post-icon','listing-path','listing-outputHref','listing-author','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: [{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-project","listing-engines","listing-language","listing-format","listing-website","listing-title","listing-date","listing-date-modified","listing-categories","listing-post-icon","listing-path","listing-outputHref","listing-author","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+      searchColumns: [],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -130,16 +130,6 @@ ul.task-list li input[type="checkbox"] {
         </div>
 <div id="listing-bio-posts" class="quarto-listing quarto-listing-container-custom">
 <section class="post-list">
-
-    <article class="post-item">
-        <time class="post-date">Nov 15, 2026</time>
-        <a class="post-title" href="./posts/first-post/first-post.html">Vim</a>
-    </article>
-
-    <article class="post-item">
-        <time class="post-date">Nov 15, 2026</time>
-        <a class="post-title" href="./posts/second-post/second-post.html">Tmux</a>
-    </article>
 
 </section>
 <div class="listing-no-matching d-none">No matching items</div>

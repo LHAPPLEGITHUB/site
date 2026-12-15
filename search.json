@@ -4,20 +4,6 @@
     "href": "index.html",
     "title": "",
     "section": "",
-    "text": "LHAPPLE \n        \n            \n                \n            \n            \n                \n            \n        \n    \n\n    \n        Tech\n\n\n\n\nNo matching items\n\n    \n\n    \n        \n            BIOINFORMATICS\n        \n\n\n\n    \n        Nov 15, 2026\n        Vim\n    \n\n    \n        Nov 15, 2026\n        Tmux\n    \n\n\nNo matching items\n\n     \n\n    \n        © 2026 LHAPPLE"
-  },
-  {
-    "objectID": "posts/first-post/first-post.html#installation-h2",
-    "href": "posts/first-post/first-post.html#installation-h2",
-    "title": "",
-    "section": "Installation h2",
-    "text": "Installation h2\n    Installing VIM is pretty straightforward on most operating systems. There is probably no single tool that I love more than Vim. It is strange to think about how much it has ended up meaning for me.\n    Vim has been a part of my entire career both as a student, researcher, and a developer. Needless GNU Laurens say, it is hard to sum up my thoughts and feelings about Vim in a short blog post. So I’ll allow it to be slightly longer than the average “The tools that I love”-posts.\n    brew install vim\n    \n\n    \n    \n    \n    ~/.vimrc\n    \n    set number\nsyntax on\n    \n    \n\n    \n    import pandas as pd\n    \n\n    \n    \n    \n    analysis.py\n    \n    import pandas as pd\ndf = pd.read_csv(\"data.csv\")\nprint(df.head())"
-  },
-  {
-    "objectID": "posts/first-post/first-post.html#favourites-h2",
-    "href": "posts/first-post/first-post.html#favourites-h2",
-    "title": "",
-    "section": "Favourites h2",
-    "text": "Favourites h2\n    Installing VIM is pretty straightforward on most operating systems. There is probably no single tool that I love more than Vim. It is strange to think about how much it has ended up meaning for me. Vim has been a part of my entire career both as a student, researcher, and a developer. Needless to say, it is hard to sum up my thoughts and feelings about Vim in a short blog post. So I’ll allow it to be slightly longer than the average “The tools that I love”-posts.\n    \n    Speed h3\n    Vim allows me to edit text and navigate very quickly. I can write a dedicated blog post on this topic alone, and a lot of people have."
+    "text": "LHAPPLE \n        \n            \n                \n            \n            \n                \n            \n        \n    \n\n    \n        Tech\n\n\n\n\nNo matching items\n\n    \n\n    \n        \n            BIOINFORMATICS\n        \n\n\n\n\nNo matching items\n\n     \n\n    \n        © 2026 LHAPPLE"
   }
 ]
