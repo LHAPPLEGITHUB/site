@@ -348,10 +348,24 @@ div.sourceCode,
 .site-footer a {
   color: inherit;
 }
-@media only screen and (max-width: 767px) {
-  .container {
-    width: 100%;
-    max-width: 600px;
-    box-sizing: border-box;
+.container,
+.mijn-blog-layout {
+  width: min(700px, 100% - 32px);
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  .post-item {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .post-title {
+    font-size: 20px;
+  }
+
+  .bioinformatics-header {
+    font-size: 1.15rem;
+    flex-wrap: wrap;
   }
 }
