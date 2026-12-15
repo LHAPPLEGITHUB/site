@@ -349,4 +349,9 @@ div.sourceCode,
   color: inherit;
 }
 
-
+@media (max-width: 600px) {
+  .container,
+  .mijn-blog-layout {
+    max-width: 100%;
+  }
+}
