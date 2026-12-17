@@ -1,1 +1,1 @@
-Sitemap: https://LHAPPLEGITHUB.github.io/site/sitemap.xml
+Sitemap: https://lhapple.dev/sitemap.xml
