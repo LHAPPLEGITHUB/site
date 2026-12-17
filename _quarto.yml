@@ -2,7 +2,17 @@ project:
   type: website
   resources:
     - CNAME
+    - Buzz.png
+    - buzztransparant_noshaders_180.png
 
 format:
   html:
     date-format: "D MMM YYYY"
+    include-in-header:
+      text: |
+        <meta name="theme-color" content="rgb(161, 47, 213)">
+        <meta name="apple-mobile-web-app-title" content="Buzz">
+        <link rel="icon" type="image/png" href="/Buzz.png">
+        <link rel="apple-touch-icon" href="/buzztransparant_noshaders_180.png">
+        <link rel="preconnect" href="https://rsms.me/">
+        <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
