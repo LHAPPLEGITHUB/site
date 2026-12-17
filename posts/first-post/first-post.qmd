@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Vim"
 date: 2026-11-15
 date-modified: 2026-11-17

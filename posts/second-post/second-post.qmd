@@ -1,0 +1,23 @@
+---
+title: "Tmux"
+date: 2026-11-15
+date-modified: "5/23/2021"
+description: "Post description"
+categories: [bioinformatics]
+---
+
+<style>
+  vu {
+    color: #0077B3;
+    font-weight: 600;
+  }
+
+  brew {
+    background-color: #0077B3;
+    color: #ffffff;
+    padding: 0.1em 0.4em;
+    border-radius: 4px;
+  }
+</style>
+
+I love working with the command line. The command I type often is the <vu>tmux</vu> command. 

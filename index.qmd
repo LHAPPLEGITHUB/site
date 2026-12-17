@@ -22,7 +22,9 @@ format:
     include-in-header:
       text: |
         <meta name="theme-color" content="light dark">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="icon" type="image/png" href="Buzz.png">
+        <link rel="apple-touch-icon" href="Buzz-180.png">
         <link rel="preconnect" href="https://rsms.me/">
         <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
 ---
@@ -30,7 +32,7 @@ format:
 ```{=html}
 <main class="container">
     <header class="terminal-header">
-        <div class="buzz"><img src="/Buzz.png"></div><div class="dev-title" id="show-bar"> LHAPPLE </div>
+        <div class="buzz"><a href="/index.html"><img src="/Buzz.png" alt="Home"></a></div><div class="dev-title"> LHAPPLE </div>
         <div class="icons">
             <a href="https://github.com/lhapplegithub" class="header-item">
                 <img src="github.svg" alt="GitHub logo" class="icon-img icon-github">

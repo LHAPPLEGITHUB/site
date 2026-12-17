@@ -1,2 +1,8 @@
 project:
   type: website
+  resources:
+    - CNAME
+
+format:
+  html:
+    date-format: "D MMM YYYY"

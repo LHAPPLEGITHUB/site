@@ -2,7 +2,6 @@
   {
     "listing": "/index.html",
     "items": [
-      "/posts/first-post/first-post.html",
       "/posts/second-post/second-post.html"
     ]
   }
